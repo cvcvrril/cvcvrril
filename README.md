@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Inés Martínez</h1>
 
-![Profile banner](https://github.com/cvcvrril/cvcvrril/blob/main/githubbanner.png)
+![Profile banner](https://github.com/cvcvrril/cvcvrril/blob/main/blog_banner.jpg)
 
 ![Profile views](https://komarev.com/ghpvc/?username=cvcvrril&color=red)
 
