@@ -9,5 +9,5 @@
 ### 📕 Socials:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-D32F2F?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ines-martinez-rodriguez/)
-[![Webpage](https://img.shields.io/badge/Webpage-D32F2F?style=flat-square&logo=safari&logoColor=white)](https://cvcvrril.github.io/)
+[![Webpage](https://img.shields.io/badge/Webpage-D32F2F?style=flat-square&logo=safari&logoColor=white)](https://cvcvrril-page.pages.dev/)
 [![Blog](https://img.shields.io/badge/Blog-D32F2F?style=flat-square&logo=gitbook&logoColor=white)](https://cvcvrril.gitbook.io/blog)
